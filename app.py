@@ -40,3 +40,8 @@ st.page_link(
 st.page_link("pages/customer_tracker.py", label="👥 Customer Tracker")
 st.page_link("pages/ai_insights.py", label="🤖 AI Insights")
 st.page_link("pages/leaderboard.py", label="🏆 Leaderboard")
+
+st.page_link(
+    "pages/customer_insights.py",
+    label="🔍 Customer Insights"
+)

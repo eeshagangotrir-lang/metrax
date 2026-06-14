@@ -13,9 +13,3 @@ team_df.sort_values(
 "Sales",
 ascending=False
 )
-
-
-1. Rahul
-2. Priya
-3. John
-4. Alex
