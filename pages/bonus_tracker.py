@@ -1,5 +1,24 @@
-score=
-(
+import streamlit as st
+sales = st.number_input(
+    "Number of Sales",
+    min_value=0
+)
+
+customers = st.number_input(
+    "Number of Customers",
+    min_value=0
+)
+
+import pandas as pd
+
+df = pd.read_csv("data/sales.csv")
+
+sales = df["Sales"].sum()
+customers = df["Customers"].sum()
+
+score = sales * 5 + customers * 2
+
+score= (
 sales*5
 +
 customers*2
